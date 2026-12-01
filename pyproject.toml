@@ -52,8 +52,8 @@ dev = [
     { include-group = "zizmor" },
 ]
 docs = [
-    "mkdocstrings-python>=2.0.10",
-    "zensical>=0.0.72",
+    "mkdocstrings-python>=2.0.11",
+    "zensical>=0.1.3",
 ]
 lint = ["ruff>=0.17.2"]
 rumdl = ["rumdl>=0.3.0"]
