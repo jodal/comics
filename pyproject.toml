@@ -59,7 +59,7 @@ lint = ["ruff>=0.17.2"]
 rumdl = ["rumdl>=0.3.0"]
 tests = [
     "freezegun>=1.5.5",
-    "pytest>=9.1.1",
+    "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
     "pytest-django>=4.14.0",
     "pytest-mock>=3.17.0",
