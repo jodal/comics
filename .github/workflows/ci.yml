@@ -49,7 +49,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           python-version: ${{ matrix.python }}
           activate-environment: true
@@ -63,7 +63,7 @@ jobs:
         if: ${{ ! matrix.coverage }}
       - run: tox -e ${{ matrix.tox }} -- --cov-report=xml
         if: ${{ matrix.coverage }}
-      - uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7
+      - uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7
         if: ${{ matrix.coverage }}
         with:
           use_oidc: true
@@ -82,7 +82,7 @@ jobs:
           # Fetch full history and tags so the version can be derived
           fetch-depth: 0
           persist-credentials: false
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           python-version: "3.14"
           # Avoid cache poisoning in the job that publishes the image
@@ -132,7 +132,7 @@ jobs:
       - name: Register release in Sentry
         # Only runs where the Sentry secrets are configured, e.g. not in forks
         if: ${{ steps.sentry.outputs.enabled == 'true' }}
-        uses: getsentry/action-release@2e505a70ff06dac263413242aa3617fec90134e5 # v3.9.1
+        uses: getsentry/action-release@83a53cd388fe80bdcb17f99958e3639774b6df01 # v3.9.2
         env:
           SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
           SENTRY_ORG: ${{ secrets.SENTRY_ORG }}
