@@ -32,7 +32,7 @@ dependencies = [
 
 [project.optional-dependencies]
 cache = ["pymemcache>=4.0.0"]
-pgsql = ["psycopg[pool]>=3.3.6"]
+pgsql = ["psycopg[pool]>=3.3.11"]
 server = ["granian>=2.8.5"]
 
 [project.scripts]
